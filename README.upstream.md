@@ -1,9 +1,3 @@
-# StereoView-KO (unofficial Korean edition)
-
-This is a modified edition, not the original app. See [changes, attribution and build information](PUBLIC_RELEASE.md). Free distribution only (noncommercial for DepthView KO).
-
----
-
 # NeoXR
 
 A small VR video player for XREAL glasses.
