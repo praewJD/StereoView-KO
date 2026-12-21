@@ -1,0 +1,31 @@
+.gradle/
+build/
+app/build/
+local.properties
+.DS_Store
+*.iml
+.idea/
+.kotlin/
+
+# signing — never commit
+keystore.properties
+*.jks
+*.keystore
+
+# local working notes, not part of the project
+CLAUDE.md
+next_steps.md
+docs/agents/
+.claude/
+.remember/
+
+# demo master (kept locally, only the compressed demo.mp4 is committed)
+docs/video/NeoXR-demo-video.mp4
+
+*.apk
+*.jks
+*.keystore
+*.p12
+keystore.properties
+*.log
+app/build/
